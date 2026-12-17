@@ -16,14 +16,14 @@ export default function HeroBanner({ onBrowseClick }) {
         }}
       />
 
-      <div className="relative max-w-[1280px] mx-auto px-6 py-10 sm:py-12 lg:py-0 lg:min-h-[372px] flex flex-col lg:flex-row lg:items-center">
-        {/* Sharp native-ratio artwork (never upscaled beyond 1024x341) seamlessly feathered into background */}
-        <div className="order-2 mt-6 lg:order-none lg:mt-0 lg:absolute lg:right-0 lg:top-1/2 lg:-translate-y-1/2 lg:w-[880px] xl:w-[1024px] max-w-full pointer-events-none select-none">
+      <div className="relative max-w-[1280px] mx-auto px-6 py-10 sm:py-12 lg:py-0 lg:min-h-[348px] flex flex-col lg:flex-row lg:items-center">
+        {/* Crisp 2x-enhanced native-ratio artwork (never upscaled on HiDPI screens) seamlessly feathered into background */}
+        <div className="order-2 mt-6 lg:order-none lg:mt-0 lg:absolute lg:right-2 lg:top-1/2 lg:-translate-y-1/2 lg:w-[740px] xl:w-[820px] max-w-full pointer-events-none select-none">
           <img
             src="/assets/hero-banner-sharp.png"
             alt="北软交互设计中心 · AI 与交互设计视频学习"
-            width={1024}
-            height={341}
+            width={2048}
+            height={682}
             className="w-full h-auto block"
           />
         </div>
