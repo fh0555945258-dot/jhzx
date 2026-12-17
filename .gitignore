@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+client/dist/
+admin/dist/
+
+# Secrets & SQLite WAL temp files
+server/data/.jwt_secret
+server/data/*.db-shm
+server/data/*.db-wal
+
+# Local exports & archives
+*.zip
+对话记录.txt
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
